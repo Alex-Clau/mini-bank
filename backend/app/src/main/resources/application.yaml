@@ -1,3 +1,28 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /api/v1
+
 spring:
   application:
-    name: mini-bank
+    name: minibank
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres?currentSchema=minibank
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    out-of-order: true
+    enabled: true
+    locations: classpath:db/migration/minibank
+    baseline-on-migrate: true
+    baseline-version: 0
