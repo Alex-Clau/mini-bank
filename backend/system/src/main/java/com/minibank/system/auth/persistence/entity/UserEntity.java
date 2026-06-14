@@ -1,4 +1,4 @@
-package com.minibank.system.auth.persistance.entity;
+package com.minibank.system.auth.persistence.entity;
 
 import com.minibank.common.entity.AbstractEntity;
 import jakarta.persistence.*;
