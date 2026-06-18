@@ -13,7 +13,7 @@
 * Users can manage their own accounts (create / delete) and perform standard operations (withdraw, deposit, transfer).
 * Users can transfer money from their account to another user's account.
 * Users can schedule payments to an account for a specific future date.
-* Admins have the ability to check other users' activity.
+* Admins can check other users' activity.
 
 ## Modules
 
